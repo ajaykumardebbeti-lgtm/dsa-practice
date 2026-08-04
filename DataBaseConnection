@@ -1,0 +1,17 @@
+class DataBaseConnection {
+
+private static DataBaseConnection instance = null;
+
+    public static DataBaseConnection getInstance() {
+        if (instance == null) {
+            instance = new DataBaseConnection();
+        }
+        return instance;
+    }
+
+
+private DataBaseConnection() {
+        // Private constructor to prevent instantiation
+    }
+
+}

@@ -1,0 +1,9 @@
+public class DataBaseConnection {
+    public static void main(String[] args) {
+        // Database connection code goes here
+        System.out.println("Connecting to the database...");
+        // Example: Establishing a connection to a database
+         DataBaseConnection conn = DataBaseConnection.getInstance();
+        System.out.println("Connected to the database successfully!");
+    }
+}
